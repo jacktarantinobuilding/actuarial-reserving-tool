@@ -1,0 +1,10 @@
+.venv/
+.claude/
+node_modules/
+__pycache__/
+*.pyc
+~*
+.pytest_cache/
+todo.md
+.DS_Store
+Thumbs.db
