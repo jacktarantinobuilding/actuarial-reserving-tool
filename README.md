@@ -1,5 +1,7 @@
 # TeamAnalyst
 
+**Website:** https://teamanalyst-ai.netlify.app/
+
 TeamAnalyst is the result of a research initiative by the Casualty Actuarial Society (CAS) to explore the use of agentic tools in actuarial work. It targets a specific workflow: development of actuarial reserve ultimate estimates. 
 
 The project is a collection of Markdown files and Python scripts that agentic tools can use to run the workflow, organized to match the expected organization of these files for different tools.
