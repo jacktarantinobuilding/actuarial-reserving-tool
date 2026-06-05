@@ -1,0 +1,15 @@
+# Normalize line endings: store as LF in git, check out with the platform's native line ending.
+# Eliminates noisy diffs when files are edited on different OSes (Windows CRLF vs Mac/Linux LF).
+* text=auto
+
+# Pre-declare binary files so git never tries to normalize them.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary
+*.xlsx binary
+*.xls binary
+*.pdf binary
+*.docx binary
+*.pkl binary
