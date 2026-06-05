@@ -1,0 +1,3 @@
+# Generated POC workbooks — not source
+*.xlsx
+__pycache__/
